@@ -8,8 +8,6 @@
 A comprehensive machine learning project that predicts house prices in King County, Washington with **99.6% accuracy**. This end-to-end data science solution includes data analysis, model building, and a deployed web application.
 
 
-![Web App Screenshot](https://via.placeholder.com/800x400.png?text=Web+App+Screenshot+%7C+Add+actual+screenshot+later)
-
 ## 📊 Project Highlights
 
 - **🎯 Exceptional Accuracy**: 99.6% R² score on test data
